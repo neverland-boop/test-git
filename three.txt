@@ -1,1 +1,2 @@
 This is file three.
+My new line is this
